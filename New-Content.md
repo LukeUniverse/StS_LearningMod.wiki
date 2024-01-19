@@ -42,7 +42,7 @@ Burst
 Blue:
 Relic:
 **Burning Blood** is replaced by: **Hellfire Battery**
-Effect: If you have no orb slots, gain two orb slots. At the beginning of combat channel a Hellfire Orb.
+Effect: If you have no orb slots, gain two orb slots. At the beginning of combat channel a Hellfire* Orb. *(see bottom of page)
 Deck:
 Removes if able: Bash, Strike
 Adds: Ball Lightning, Recursion
@@ -75,11 +75,28 @@ Add: Eruption, Vigilance
 Adds to Card Pool:
 _Common_
 Crescendo
-EmptyBody
-EmptyFist
-FlurryOfBlows
+Empty Body
+Empty Fist
+Flurry Of Blows
 Tranquility
 _Uncommon_
-EmptyMind
-FearNoEvil
+Empty Mind
+Fear No Evil
+Indignation
+Inner Peace
+Like Water
+Simmering Fury
+Tantrum
 _Rare_
+Blasphemy
+
+
+Other:
+
+New Orb type: 
+Hellfire
+Currently not spawnable any other way, though Recursion effects will consume + correctly respawn it.
+Effect:
+At the start of your turn gain 2 Temporary Strength,
+Evoke:
+Apply 1 Vulnerable to a random enemy.
