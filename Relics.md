@@ -45,7 +45,7 @@ Like Water
 Simmering Fury  
 Tantrum  
 Mental Fortress  
-Rushdown
+Rushdown  
 _**Rare cards added to reward pool:**_  
 Blasphemy
 
