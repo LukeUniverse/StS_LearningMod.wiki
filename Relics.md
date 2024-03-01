@@ -49,9 +49,17 @@ Rushdown
 _**Rare cards added to reward pool:**_  
 Blasphemy
 
-
 ## Watcher changes:
-
+### Deck changes:
+Removes: Nothing?
+Adds: Nothing?
+### Card Reward changes:
+_**Common cards added to reward pool:**_  
+Nothing?
+_**Uncommon cards added to reward pool:**_  
+Nothing?
+_**Rare cards added to reward pool:**_  
+Nothing?
 # Hellfire Battery
 This is the relic for multiclassing between the Ironclad and the Defect
 
