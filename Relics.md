@@ -55,11 +55,11 @@ Removes: Nothing?
 Adds: Nothing?
 ### Card Reward changes:
 _**Common cards added to reward pool:**_  
-Nothing?
+Nothing?  
 _**Uncommon cards added to reward pool:**_  
-Nothing?
+Nothing?  
 _**Rare cards added to reward pool:**_  
-Nothing?
+Nothing?  
 # Hellfire Battery
 This is the relic for multiclassing between the Ironclad and the Defect
 
