@@ -19,23 +19,23 @@ Each Relic does a variety of things:
 
 [Stance Chip](#Stance-Chip) Defect <> Watcher
 
-### Blood Lotus
+# Blood Lotus
 This is the relic for multiclassing between the Ironclad and the Watcher
 ## Ironclad changes:
 ## Watcher changes:
 
-### Hellfire Battery
+# Hellfire Battery
 This is the relic for multiclassing between the Ironclad and the Defect
 
-### Infection Mutagen
+# Infection Mutagen
 This is the relic for multiclassing between the Ironclad and the Silent.
 
 Effect:
 Gives 1 Strength. Applies 1 Poison per Strength on hit that is not completely blocked. Also Heals 1 at the end of combat for each enemy that died via Poison.
 
 
-### Noxious Battery
+# Noxious Battery
 This is the relic for multiclassing between the Silent and the Defect
 
-### Stance Chip
+# Stance Chip
 This is the relic for multiclassing between the Defect and the Watcher
