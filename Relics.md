@@ -84,7 +84,7 @@ Tempest
 _**Rare cards added to reward pool:**_  
 Electrodynamics  
 MultiCast  
-ThunderStrike  
+Thunder Strike  
 
 ## Defect changes:
 ### Deck changes:
@@ -107,12 +107,134 @@ Limit Break
 # Infection Mutagen
 This is the relic for multiclassing between the Ironclad and the Silent.
 
-Effect:
 Gives 1 Strength. Applies 1 Poison per Strength on hit that is not completely blocked. Also Heals 1 at the end of combat for each enemy that died via Poison.
 
+## Ironclad changes:
+### Deck changes:
+Removes: Bash, Strike   
+Adds: Bouncing Flask, Poisoned Stab
+### Card Reward changes:
+_**Common cards added to reward pool:**_  
+Bane  
+Deadly Poison  
+Poisoned Stab  
+_**Uncommon cards added to reward pool:**_  
+Bouncing Flask  
+Catalyst  
+Crippling Poison  
+Noxious Fumes  
+_**Rare cards added to reward pool:**_  
+Corpse Explosion  
+Burst
+
+## Silent changes:
+### Deck changes:
+Removes: Defend, Survivor
+Adds: Bash  
+### Card Reward changes:
+_**Common cards added to reward pool:**_  
+Flex  
+Heavy Blade  
+Twin Strike  
+_**Uncommon cards added to reward pool:**_  
+Inflame  
+Pummel  
+Spot Weakness  
+_**Rare cards added to reward pool:**_  
+Demon Form  
+Double Tap  
+Limit Break  
 
 # Noxious Battery
 This is the relic for multiclassing between the Silent and the Defect
 
+If you have no orb slots, gain two orb slots. At the beginning of combat channel a Noxious Orb.
+
+## Silent changes:
+### Deck changes:
+Removes: Defend, Strike   
+Adds: Ball Lightning, Recursion   
+### Card Reward changes:
+_**Common cards added to reward pool:**_  
+Ball Lightning  
+Recursion  
+Claw  
+_**Uncommon cards added to reward pool:**_  
+Lock On  
+Capacitor  
+Consume  
+Defragment  
+Static Discharge  
+Storm  
+Tempest    
+_**Rare cards added to reward pool:**_  
+Electrodynamics  
+Multi Cast  
+Thunder Strike   
+
+## Defect changes:
+### Deck changes:
+Removes: Zap  
+Adds: Deadly Poison  
+### Card Reward changes:
+_**Common cards added to reward pool:**_  
+Bane  
+Deadly Poison  
+Poisoned Stab  
+_**Uncommon cards added to reward pool:**_  
+Bouncing Flask  
+Catalyst  
+Crippling Poison  
+Noxious Fumes  
+_**Rare cards added to reward pool:**_  
+Corpse Explosion  
+Envenom  
+Burst  
 # Stance Chip
 This is the relic for multiclassing between the Defect and the Watcher
+
+When you would enter a stance, instead channel an orb that when evoked puts you into that stance (WIP)
+
+## Defect changes:
+### Deck changes:
+Removes: Strike, Defend, Zap   
+Adds: Eruption, Vigilance, Flurry of Blows  
+### Card Reward changes:
+_**Common cards added to reward pool:**_  
+Crescendo  
+Empty Body  
+Empty Fist  
+Flurry of Blows  
+Tranquility  
+_**Uncommon cards added to reward pool:**_  
+Empty Mind  
+Fear No Evil  
+Indignation  
+Inner Peace  
+Like Water  
+Simmering Fury  
+Tantrum    
+Mental Fortress  
+Rushdown  
+_**Rare cards added to reward pool:**_  
+Blasphemy    
+
+## Watcher changes:
+### Deck changes:
+Removes: Strike, Defend
+Adds: Recursion, Zap ??
+### Card Reward changes:
+_**Common cards added to reward pool:**_  
+Ball Lightning  
+Recursion    
+_**Uncommon cards added to reward pool:**_  
+Lock On  
+Consume  
+Defragment  
+Static Discharge  
+Storm  
+Tempest  
+_**Rare cards added to reward pool:**_  
+Electrodynamics  
+Multi Cast  
+Thunder Strike   
