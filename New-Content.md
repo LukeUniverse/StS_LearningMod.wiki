@@ -1,6 +1,4 @@
-0.1 release:
-
-Event:  
+# Event:  
 MultiverseEvent
 
 ~Only spawns in Act 1.  
@@ -18,13 +16,20 @@ The second option currently does absolutely nothing.
 
 The first one though essentially multi-classes you into the class matching the color of the event text.  
 
-Green:  
+# New Relics:
+
+Ironclad <-> Silent
 Relic:  
-**Burning Blood** is replaced by: **Infectious Mutagen**  
+[Burning Blood](https://slay-the-spire.fandom.com/wiki/Burning_Blood) / [Ring of the Snake](https://slay-the-spire.fandom.com/wiki/Ring_of_the_Snake) is replaced by new relic: **Infectious Mutagen**  
 Effect: Gives 1 Strength, and applies 1 Poison per Strength on unblocked hit. Also Heals 1 at the end of combat for each enemy that died via Poison  
-Deck:   
-Removes if able: Bash, Strike  
-Adds: Bouncing Flask, Poisoned Stab  
+
+When acquired as the Ironclad:
+Removes from deck if able: Bash, Strike  
+Adds to your deck: Bouncing Flask, Poisoned Stab  
+
+When acquired as the Silent:
+Removes from deck if able: Defend, Survivor
+Adds to your deck: Bash
 
 Adds to Card Pool:  
 _Common_  
