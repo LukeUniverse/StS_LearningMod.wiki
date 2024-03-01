@@ -26,10 +26,30 @@ When ever you enter Calm, gain 1 Dexterity and 1 Weak.
 When ever you enter Wrath, gain 1 Strength and 1 Frail.
 
 ## Ironclad changes:
-# Deck changes:
+### Deck changes:
 Removes: Bash, Defend.  
 Adds: Eruption, Vigilance.
-# Card Reward changes:
+### Card Reward changes:
+Common cards added to reward pool:  
+Crescendo  
+Empty Body  
+Empty Fist  
+Flurry of Blows  
+Tranquility  
+Uncommon:  
+Empty Mind  
+Fear No Evil  
+Indignation  
+Inner Peace  
+Like Water  
+Simmering Fury  
+Tantrum  
+Mental Fortress  
+Rushdown
+Rare:  
+Blasphemy
+
+
 ## Watcher changes:
 
 # Hellfire Battery
