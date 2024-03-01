@@ -21,8 +21,8 @@ Each Relic does a variety of things:
 
 ### Blood Lotus
 This is the relic for multiclassing between the Ironclad and the Watcher
-##Ironclad changes:
-##Watcher changes:
+## Ironclad changes:
+## Watcher changes:
 
 ### Hellfire Battery
 This is the relic for multiclassing between the Ironclad and the Defect
