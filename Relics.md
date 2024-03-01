@@ -63,6 +63,47 @@ Nothing?
 # Hellfire Battery
 This is the relic for multiclassing between the Ironclad and the Defect
 
+If you have no orb slots, gain two orb slots. At the beginning of combat channel a Hellfire Orb.
+
+## Ironclad changes:
+### Deck changes:
+Removes: Bash, Strike.  
+Adds: Recursion, Ball Lightning    
+### Card Reward changes:
+_**Common cards added to reward pool:**_  
+Ball Lightning  
+Recursion  
+_**Uncommon cards added to reward pool:**_  
+Lock On  
+Capacitor  
+Consume  
+Defragment  
+Static Discharge  
+Storm  
+Tempest    
+_**Rare cards added to reward pool:**_  
+Electrodynamics  
+MultiCast  
+ThunderStrike  
+
+## Defect changes:
+### Deck changes:
+Removes: Zap  
+Adds: Bash  
+### Card Reward changes:
+_**Common cards added to reward pool:**_  
+Flex  
+Heavy Blade  
+Twin Strike  
+_**Uncommon cards added to reward pool:**_  
+Inflame  
+Pummel  
+Spot Weakness  
+_**Rare cards added to reward pool:**_  
+Demon Form  
+Double Tap  
+Limit Break  
+
 # Infection Mutagen
 This is the relic for multiclassing between the Ironclad and the Silent.
 
