@@ -145,6 +145,35 @@ Demon Form
 Double Tap  
 Limit Break  
 
+# Locket of the Snake
+This is the relic for multiclassing between the Silent and the Watcher
+
+WIP
+
+## Silent changes:
+### Deck changes:
+Removes: WIP     
+Adds: WIP  
+### Card Reward changes:
+_**Common cards added to reward pool:**_  
+WIP  
+_**Uncommon cards added to reward pool:**_  
+WIP  
+_**Rare cards added to reward pool:**_  
+WIP  
+
+## Watcher changes:
+### Deck changes:
+Removes: WIP  
+Adds: WIP  
+### Card Reward changes:
+_**Common cards added to reward pool:**_  
+WIP  
+_**Uncommon cards added to reward pool:**_  
+WIP  
+_**Rare cards added to reward pool:**_  
+WIP    
+
 # Noxious Battery
 This is the relic for multiclassing between the Silent and the Defect
 
