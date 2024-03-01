@@ -191,7 +191,7 @@ Corpse Explosion
 Envenom  
 Burst  
 # Stance Chip
-This is the relic for multiclassing between the Defect and the Watcher
+This is the relic for multiclassing between the Defect and the Watcher. This one is by far still the most WIP I feel like?
 
 When you would enter a stance, instead channel an orb that when evoked puts you into that stance (WIP)
 
