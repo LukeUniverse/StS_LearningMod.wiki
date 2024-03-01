@@ -21,7 +21,15 @@ Each Relic does a variety of things:
 
 # Blood Lotus
 This is the relic for multiclassing between the Ironclad and the Watcher
+
+When ever you enter Calm, gain 1 Dexterity and 1 Weak.
+When ever you enter Wrath, gain 1 Strength and 1 Frail.
+
 ## Ironclad changes:
+#Deck changes:
+Removes: Bash, Defend.
+Adds: Eruption, Vigilance.
+#Card Reward changes:
 ## Watcher changes:
 
 # Hellfire Battery
