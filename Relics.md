@@ -19,6 +19,8 @@ Each Relic does a variety of things:
 [Stance Chip](link) Defect <> Watcher
 
 ### Blood Lotus
+
+### Infection Mutagen
 This is the relic for multiclassing between the Ironclad and the Silent.
 
 Effect:
