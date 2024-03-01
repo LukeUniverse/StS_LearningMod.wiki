@@ -1,6 +1,6 @@
 This mod contains a number of new relics allowing multiclassing between the various base game classes.
 
-[Blood Lotus](link) - Ironclad <> Watcher
+[Blood Lotus](#Blood-Lotus) - Ironclad <> Watcher
 
 [Hellfire Battery](link) Ironclad <> Defect
 
@@ -11,3 +11,94 @@ This mod contains a number of new relics allowing multiclassing between the vari
 [Noxious Battery](link) Silent <> Defect
 
 [Stance Chip](link) Defect <> Watcher
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+### Blood Lotus
