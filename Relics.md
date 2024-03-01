@@ -30,13 +30,13 @@ When ever you enter Wrath, gain 1 Strength and 1 Frail.
 Removes: Bash, Defend.  
 Adds: Eruption, Vigilance.
 ### Card Reward changes:
-Common cards added to reward pool:  
+_**Common cards added to reward pool:**_  
 Crescendo  
 Empty Body  
 Empty Fist  
 Flurry of Blows  
 Tranquility  
-Uncommon:  
+_**Uncommon cards added to reward pool:**_  
 Empty Mind  
 Fear No Evil  
 Indignation  
@@ -46,7 +46,7 @@ Simmering Fury
 Tantrum  
 Mental Fortress  
 Rushdown
-Rare:  
+_**Rare cards added to reward pool:**_  
 Blasphemy
 
 
