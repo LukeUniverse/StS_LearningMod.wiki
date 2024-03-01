@@ -8,20 +8,32 @@ Each Relic does a variety of things:
 
 [Blood Lotus](#Blood-Lotus) - Ironclad <> Watcher
 
-[Hellfire Battery](link) Ironclad <> Defect
+[Hellfire Battery](#Hellfire-Battery) Ironclad <> Defect
 
-[Infection Mutagen](link) Ironclad <> Silent
+[Infection Mutagen](#Infection-Mutagen) Ironclad <> Silent
 
-[Locket of the Snake](link) Silent <> Watcher
+[Locket of the Snake](#Locket-of-the-Snake) Silent <> Watcher
 
-[Noxious Battery](link) Silent <> Defect
+[Noxious Battery](#Noxious-Battery) Silent <> Defect
 
-[Stance Chip](link) Defect <> Watcher
+[Stance Chip](#Stance-Chip) Defect <> Watcher
 
 ### Blood Lotus
+
+
+### Hellfire Battery
 
 ### Infection Mutagen
 This is the relic for multiclassing between the Ironclad and the Silent.
 
 Effect:
 Gives 1 Strength. Applies 1 Poison per Strength on hit that is not completely blocked. Also Heals 1 at the end of combat for each enemy that died via Poison.
+
+
+### Noxious Battery
+
+
+### Blood Lotus
+
+
+### Stance Chip
