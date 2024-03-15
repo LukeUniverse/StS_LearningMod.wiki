@@ -44,8 +44,8 @@ Inner Peace
 Like Water  
 Simmering Fury  
 Tantrum  
-Mental Fortress  
-Rushdown  
+Mental Fortress** ----Maybe remove these two?
+Rushdown**  --------/\
 _**Rare cards added to reward pool:**_  
 Blasphemy
 
@@ -60,6 +60,9 @@ _**Uncommon cards added to reward pool:**_
 Nothing?  
 _**Rare cards added to reward pool:**_  
 Nothing?  
+
+There should def be something for the watcher... But right now there isn't! Revisit this later. Maybe play more Watcher first.
+
 # Hellfire Battery
 This is the relic for multiclassing between the Ironclad and the Defect
 
@@ -88,8 +91,8 @@ Thunder Strike
 
 ## Defect changes:
 ### Deck changes:
-Removes: Zap  
-Adds: Bash  
+Removes: Dualcast**, Zap  
+Adds: Bash, Recursion**(Does this swap make sense?)  
 ### Card Reward changes:
 _**Common cards added to reward pool:**_  
 Flex  
@@ -125,6 +128,7 @@ Crippling Poison
 Noxious Fumes  
 _**Rare cards added to reward pool:**_  
 Corpse Explosion  
+Envenom  
 Burst
 
 ## Silent changes:
@@ -155,27 +159,27 @@ The first time each combat you discard a Attack, deal 6 damage to a random enemy
 
 ## Silent changes:
 ### Deck changes:
-Removes: WIP     
-Adds: WIP  
+Removes: Strike, Defend, Neutralize, Survivor     
+Adds: Just Lucky, Third Eye  
 ### Card Reward changes:
 _**Common cards added to reward pool:**_  
-WIP  
+WIP/TODO  
 _**Uncommon cards added to reward pool:**_  
-WIP  
+WIP/TODO  
 _**Rare cards added to reward pool:**_  
-WIP  
+WIP/TODO  
 
 ## Watcher changes:
 ### Deck changes:
-Removes: WIP  
-Adds: WIP  
+Removes: WIP/TODO  
+Adds: WIP/TODO  
 ### Card Reward changes:
 _**Common cards added to reward pool:**_  
-WIP  
+WIP/TODO  
 _**Uncommon cards added to reward pool:**_  
-WIP  
+WIP/TODO  
 _**Rare cards added to reward pool:**_  
-WIP    
+WIP/TODO    
 
 # Noxious Battery
 This is the relic for multiclassing between the Silent and the Defect
@@ -184,8 +188,8 @@ If you have no orb slots, gain two orb slots. At the beginning of combat channel
 
 ## Silent changes:
 ### Deck changes:
-Removes: Defend, Strike   
-Adds: Ball Lightning, Recursion   
+Removes: Defend, Strike, Strike, Neutralize   
+Adds: Recursion, Zap   
 ### Card Reward changes:
 _**Common cards added to reward pool:**_  
 Ball Lightning  
@@ -201,13 +205,13 @@ Storm
 Tempest    
 _**Rare cards added to reward pool:**_  
 Electrodynamics  
-Multi Cast  
-Thunder Strike   
+Multi Cast    
+Rainbow  
 
 ## Defect changes:
 ### Deck changes:
-Removes: Zap  
-Adds: Deadly Poison  
+Removes: Dualcast**,Zap  
+Adds: Deadly Poison, Recursion**(Does this swap make sense?)  
 ### Card Reward changes:
 _**Common cards added to reward pool:**_  
 Bane  
@@ -247,16 +251,16 @@ Inner Peace
 Like Water  
 Simmering Fury  
 Tantrum    
-Mental Fortress  
-Rushdown  
+Mental Fortress***  
+Rushdown***(maybe remove these two?)  
 _**Rare cards added to reward pool:**_  
 Blasphemy    
 
 ## Watcher changes:
 ### Deck changes:
-Removes: Strike, Defend
-Adds: Recursion, Zap ??
-### Card Reward changes:
+Removes: Strike, ???  
+Adds: Recursion, ???  
+### Card Reward changes: (WIP)
 _**Common cards added to reward pool:**_  
 Ball Lightning  
 Recursion    
@@ -270,4 +274,4 @@ Tempest
 _**Rare cards added to reward pool:**_  
 Electrodynamics  
 Multi Cast  
-Thunder Strike   
+Rainbow 
