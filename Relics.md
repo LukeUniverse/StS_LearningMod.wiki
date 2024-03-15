@@ -148,9 +148,10 @@ Limit Break
 # Locket of the Snake
 This is the relic for multiclassing between the Silent and the Watcher
 
-Discarding cards during a Scry action counts as discarding."The first time each combat you discard a Power, add a Miracle to your hand.",
-      "The first time each combat you discard a Skill, gain 5 block.",
-      "The first time each combat you discard a Attack, deal 6 damage to a random enemy."
+Discarding cards during a Scry action counts as discarding.
+The first time each combat you discard a Power, add a Miracle to your hand.
+The first time each combat you discard a Skill, gain 5 block.
+The first time each combat you discard a Attack, deal 6 damage to a random enemy.
 
 ## Silent changes:
 ### Deck changes:
@@ -224,7 +225,8 @@ Burst
 # Stance Chip
 This is the relic for multiclassing between the Defect and the Watcher. This one is by far still the most WIP I feel like?
 
-When you would enter a stance, instead channel an orb that when evoked puts you into that stance (WIP)
+When you would enter a stance, instead channel an orb that when evoked puts you into that stance. (WIP)
+(also adds a card into your hand upon channeling the orb, and at start of your turn that will evoke your left most orb if it is a stance orb, said card purges on Use and at EoT if in your hand. Still trying to figure out this relic honestly it sounds cooler than it actually is right now I feel like?)
 
 ## Defect changes:
 ### Deck changes:
