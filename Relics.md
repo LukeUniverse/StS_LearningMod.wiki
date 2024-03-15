@@ -148,7 +148,9 @@ Limit Break
 # Locket of the Snake
 This is the relic for multiclassing between the Silent and the Watcher
 
-WIP
+Discarding cards during a Scry action counts as discarding."The first time each combat you discard a Power, add a Miracle to your hand.",
+      "The first time each combat you discard a Skill, gain 5 block.",
+      "The first time each combat you discard a Attack, deal 6 damage to a random enemy."
 
 ## Silent changes:
 ### Deck changes:
